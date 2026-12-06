@@ -1,0 +1,14 @@
+# Environment and secrets — never commit these
+.env
+.env.*
+*.pem
+*.key
+# OS files
+.DS_Store
+Thumbs.db
+# Editor files
+.vscode/
+.idea/
+# Large raw data — add deliberately, with permission, not by default
+*.zip
+*.tar.gz
